@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.site-header {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.nav {
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    margin-left: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #007bff;
+}
+
+.page {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #222;
+}
+
+.hero,
+.inner-hero {
+    padding: 40px 20px;
+}
+
+.hero-copy,
+.inner-hero p {
+    color: #555;
+}
+
+.button,
+.button-row a {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 16px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+}
+
+.button.secondary {
+    background-color: white;
+    color: #007bff;
+}
+
+.content-grid,
+.contact-layout {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.content-grid > div,
+.contact-layout > * {
+    flex: 1;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.value-card,
+.contact-card,
+.contact-details {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.form-grid {
+    display: grid;
+    gap: 15px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+}

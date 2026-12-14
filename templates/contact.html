@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North &amp; Pine | Contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="/"><span class="brand-mark">N&amp;P</span></a>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+                <a class="active" href="/contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="inner-hero">
+            
+        </section>
+
+        <section class="contact-layout">
+            <aside class="contact-details">
+                <h2>Contact details</h2>
+                <div class="detail">
+                    <strong>Email</strong>
+                    <a href="mailto:hello@northandpine.com">hello@northandpine.com</a>
+                </div>
+                <div class="detail">
+                    <strong>Location</strong>
+                    <p>Available worldwide</p>
+                </div>
+                <div class="detail">
+                    <strong>Response time</strong>
+                    <p>Within 1–2 working days</p>
+                </div>
+            </aside>
+
+            <form class="contact-card">
+                <h2>Send a message</h2>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name">
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@example.com">
+                    </div>
+                    <div class="field full">
+                        <label for="subject">Subject</label>
+                        <input id="subject" name="subject" type="text" placeholder="What can we help with?">
+                    </div>
+                    <div class="field full">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us a little about your project"></textarea>
+                    </div>
+                    <div class="field full">
+                        <button class="button" type="submit">Send message</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
